@@ -1,5 +1,7 @@
 # Drone encirclement as particles (prototype)
 
+*[CRUNCH Group](https://www.brown.edu/research/projects/crunch/) of Prof. [George Em Karniadakis](https://www.brown.edu/research/projects/crunch/george-karniadakis), Brown University. Until December 2026 this repository was called `drone-encircle`; links to the old name lead here.*
+
 N drones (1 to 8) take off from a launch area 100 m away, fly to a target and
 orbit it at a standoff radius R = 20 m, evenly spaced. The task is available
 in 2D (all drones at one altitude) and in [3D](#three-dimensions) (the drones
@@ -7,7 +9,7 @@ climb to an orbit above the target). The drones are modelled
 as **particles**: point masses whose velocity relaxes to the commanded velocity
 with the response time of their velocity controller (τ = 0.5 s), plus random
 gusts. The dynamics are integrated with the Langevin integrator of
-[ParticleGym](https://github.com/ZhaojieC/particlegym), where the command is
+[ParticleGym](https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis), where the command is
 the drift velocity.
 
 The prototype has two parts:
