@@ -12,7 +12,7 @@ license-files = ["LICENSE"]
 authors = [{ name = "Zhaojie Chai" }]
 requires-python = ">=3.12"
 dependencies = [
-  "particlegym @ git+https://github.com/ZhaojieC/particlegym@main",
+  "particlegym @ git+https://github.com/ZhaojieC/ParticleGym-Crunch-George-Karniadakis@main",
   "jax>=0.4.30",
   "numpy>=1.26",
   "matplotlib>=3.8",
